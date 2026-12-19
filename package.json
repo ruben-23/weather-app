@@ -11,6 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "css-loader": "^7.1.2",
+    "dotenv": "^18.0.10",
     "html-loader": "^5.1.0",
     "html-webpack-plugin": "^5.6.4",
     "style-loader": "^4.0.0",

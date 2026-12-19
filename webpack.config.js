@@ -1,5 +1,9 @@
 const path = require('path');
+const webpack = require('webpack');
 const HtmlWebpackPlugin = require("html-webpack-plugin");
+const dotenv = require('dotenv');
+
+dotenv.config();
 
 module.exports = {
     mode: "development",
@@ -14,6 +18,9 @@ module.exports = {
         watchFiles: ["./src/index.html"],
     },
     plugins: [
+        new webpack.DefinePlugin({
+      'process.env.API_KEY': JSON.stringify(process.env.API_KEY),
+    }),
         new HtmlWebpackPlugin({
             template: './src/index.html',
         })
